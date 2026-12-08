@@ -1,0 +1,48 @@
+{
+  "../../../../../@crx/manifest": {
+    "file": "assets/crx-manifest.js-D9ZzlPyA.js",
+    "name": "crx-manifest.js",
+    "src": "../../../../../@crx/manifest",
+    "isEntry": true
+  },
+  "_modulepreload-polyfill-B5Qt9EMX.js": {
+    "file": "assets/modulepreload-polyfill-B5Qt9EMX.js",
+    "name": "modulepreload-polyfill"
+  },
+  "src/background.js": {
+    "file": "assets/background.js-CeWTKTry.js",
+    "name": "background.js",
+    "src": "src/background.js",
+    "isEntry": true
+  },
+  "src/content/main.js": {
+    "file": "assets/main.js-DxC4EAQ_.js",
+    "name": "main.js",
+    "src": "src/content/main.js",
+    "isEntry": true,
+    "css": [
+      "assets/main-D1yUVs2h.css"
+    ]
+  },
+  "src/engine/offscreen.html": {
+    "file": "assets/offscreen-CmCes3Nr.js",
+    "name": "offscreen",
+    "src": "src/engine/offscreen.html",
+    "isEntry": true,
+    "imports": [
+      "_modulepreload-polyfill-B5Qt9EMX.js"
+    ]
+  },
+  "src/popup/popup.html": {
+    "file": "assets/popup.html-C7-NIYgm.js",
+    "name": "popup.html",
+    "src": "src/popup/popup.html",
+    "isEntry": true,
+    "imports": [
+      "_modulepreload-polyfill-B5Qt9EMX.js"
+    ],
+    "css": [
+      "assets/popup-BtfoHbVO.css"
+    ]
+  }
+}

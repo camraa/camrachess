@@ -1,0 +1,12 @@
+#sf-panel,
+.CamraChess-popup {
+  --CamraChess-bg: #171526;
+  --CamraChess-surface: #211d34;
+  --CamraChess-hover: #302747;
+  --CamraChess-border: #3b3151;
+  --CamraChess-text: #f6f2ff;
+  --CamraChess-muted: #bdb1d1;
+  --CamraChess-accent: #c1aaff;
+  --CamraChess-accent-dark: #362753;
+  --CamraChess-font: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
